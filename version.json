@@ -1,8 +1,8 @@
 {
-  "versionCode": 35,
-  "versionName": "0.5.8",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.8.apk",
-  "sha256": "16ba323c088c688f1b80ca29be0ac20a8ffa7f3165bb711754ca580bbeb55385",
-  "notes": "Ads from Google in Home, Reels, Watch and between game rounds. Updated privacy policy.",
+  "versionCode": 36,
+  "versionName": "0.5.9",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.9.apk",
+  "sha256": "599df488cf823f3b0dc28d58228f32598eff956e6eb147728bb63879920c29fc",
+  "notes": "Ads from Google in Home, Reels, Watch and between game rounds. A cleaner Home header.",
   "required": false
 }
