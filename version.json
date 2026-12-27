@@ -1,8 +1,8 @@
 {
-  "versionCode": 36,
-  "versionName": "0.5.9",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.9.apk",
-  "sha256": "599df488cf823f3b0dc28d58228f32598eff956e6eb147728bb63879920c29fc",
-  "notes": "Ads from Google in Home, Reels, Watch and between game rounds. A cleaner Home header.",
-  "required": false
+  "versionCode": 37,
+  "versionName": "0.6.0",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.6.0.apk",
+  "sha256": "cddfbcc9ea1f3ef001832680742ebc4c00783ec29d8de912c8524b0343c18e93",
+  "notes": "Faster messages, Sent / Delivered / Seen, typing…, active status, chat themes, and message notifications even when Yorld is closed.",
+  "required": true
 }
