@@ -1,8 +1,8 @@
 {
-  "versionCode": 30,
-  "versionName": "0.5.3",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.3.apk",
-  "sha256": "1a365ba7f4318bd1fd07b97d9cfd178e75ad6ec2c02b68646d24b546060a19d7",
-  "notes": "Find real people in Search, open their profiles and follow them. Removed the sample chats from Messages.",
+  "versionCode": 31,
+  "versionName": "0.5.4",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.4.apk",
+  "sha256": "0921f1bad9accf94092369b11cbc4a2af66860fc28a53e013ca563d02076457a",
+  "notes": "Send messages, photos and voice messages to real people. Find people in Search and follow them.",
   "required": false
 }
