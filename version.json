@@ -1,8 +1,8 @@
 {
-  "versionCode": 43,
-  "versionName": "0.6.6",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.6.6.apk",
-  "sha256": "785211d0704c96a1e7c3797dfe3e857915753e3daddf583a13528b38987c550b",
-  "notes": "Earn up to 300 coins a day. Withdrawing no longer needs phone verification.",
+  "versionCode": 44,
+  "versionName": "0.6.7",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.6.7.apk",
+  "sha256": "b11a2950ac7c10ff0ae3890bc37f3c9933c374cf6e164c044b16ef9a6b1d23e8",
+  "notes": "Earn up to 300 coins a day, with bigger daily limits for likes, comments, shares, posts and reels. Withdrawing no longer needs phone verification.",
   "required": false
 }
