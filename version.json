@@ -1,0 +1,8 @@
+{
+  "versionCode": 29,
+  "versionName": "0.5.2",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.2.apk",
+  "sha256": "14cb5fa7a66cbfb6cd6c3109f75f4fb03d6009fe1a7eae886ba19365dc9271ee",
+  "notes": "Continue with Google, automatic update check, fixes for saving your profile photo.",
+  "required": false
+}
