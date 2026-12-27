@@ -1,8 +1,8 @@
 {
-  "versionCode": 34,
-  "versionName": "0.5.7",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.7.apk",
-  "sha256": "9d62db85bb5f72c5a13682027485ea19fa560faa7adf68f0be1509b3fa9bbccb",
-  "notes": "A fresh start: Yorld now shows only real people and real posts. Posts, likes, comments and notifications are live for everyone.",
-  "required": true
+  "versionCode": 35,
+  "versionName": "0.5.8",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.8.apk",
+  "sha256": "16ba323c088c688f1b80ca29be0ac20a8ffa7f3165bb711754ca580bbeb55385",
+  "notes": "Ads from Google in Home, Reels, Watch and between game rounds. Updated privacy policy.",
+  "required": false
 }
