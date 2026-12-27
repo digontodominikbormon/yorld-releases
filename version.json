@@ -1,8 +1,8 @@
 {
-  "versionCode": 41,
-  "versionName": "0.6.4",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.6.4.apk",
-  "sha256": "287375d4c500029b3d00457427448ed9d93c83cce189b920f713975f02ab9598",
-  "notes": "Big emoji in chats, Saved messages, mark as read or unread, mute chats, and report a problem with screenshots.",
+  "versionCode": 42,
+  "versionName": "0.6.5",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.6.5.apk",
+  "sha256": "9ff1afaf8a5c3bb905153de190318c85a493161351efddae2f580f1573193e8c",
+  "notes": "Reels earn 6 coins. Longer reels and videos now upload: they are made smaller on your phone first. Saved messages is now found through search.",
   "required": false
 }
