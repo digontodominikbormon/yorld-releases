@@ -1,8 +1,8 @@
 {
-  "versionCode": 42,
-  "versionName": "0.6.5",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.6.5.apk",
-  "sha256": "9ff1afaf8a5c3bb905153de190318c85a493161351efddae2f580f1573193e8c",
-  "notes": "Reels earn 6 coins. Longer reels and videos now upload: they are made smaller on your phone first. Saved messages is now found through search.",
+  "versionCode": 43,
+  "versionName": "0.6.6",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.6.6.apk",
+  "sha256": "785211d0704c96a1e7c3797dfe3e857915753e3daddf583a13528b38987c550b",
+  "notes": "Earn up to 300 coins a day. Withdrawing no longer needs phone verification.",
   "required": false
 }
