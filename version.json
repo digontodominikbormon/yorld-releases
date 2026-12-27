@@ -1,8 +1,8 @@
 {
-  "versionCode": 29,
-  "versionName": "0.5.2",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.2.apk",
-  "sha256": "14cb5fa7a66cbfb6cd6c3109f75f4fb03d6009fe1a7eae886ba19365dc9271ee",
-  "notes": "Continue with Google, automatic update check, fixes for saving your profile photo.",
+  "versionCode": 30,
+  "versionName": "0.5.3",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.3.apk",
+  "sha256": "1a365ba7f4318bd1fd07b97d9cfd178e75ad6ec2c02b68646d24b546060a19d7",
+  "notes": "Find real people in Search, open their profiles and follow them. Removed the sample chats from Messages.",
   "required": false
 }
