@@ -1,8 +1,8 @@
 {
-  "versionCode": 33,
-  "versionName": "0.5.6",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.6.apk",
-  "sha256": "6a3cecb3026fd62b39231c4deffcfec9e51b6433918ef9cb86bdb996033cad0a",
-  "notes": "Invite friends and earn coins. Messages from the Yorld team in Notifications.",
-  "required": false
+  "versionCode": 34,
+  "versionName": "0.5.7",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.7.apk",
+  "sha256": "9d62db85bb5f72c5a13682027485ea19fa560faa7adf68f0be1509b3fa9bbccb",
+  "notes": "A fresh start: Yorld now shows only real people and real posts. Posts, likes, comments and notifications are live for everyone.",
+  "required": true
 }
