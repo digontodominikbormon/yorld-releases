@@ -1,8 +1,8 @@
 {
-  "versionCode": 31,
-  "versionName": "0.5.4",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.4.apk",
-  "sha256": "0921f1bad9accf94092369b11cbc4a2af66860fc28a53e013ca563d02076457a",
-  "notes": "Send messages, photos and voice messages to real people. Find people in Search and follow them.",
+  "versionCode": 32,
+  "versionName": "0.5.5",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.5.5.apk",
+  "sha256": "ab98b3125588fbe381ce87f3a479e0744178fadf625437017c0359c81222bb03",
+  "notes": "Yorld Coins: see your coins, how to earn them each day, and withdraw as USDT. Messages with real people.",
   "required": false
 }
