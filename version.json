@@ -1,8 +1,8 @@
 {
-  "versionCode": 39,
-  "versionName": "0.6.2",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.6.2.apk",
-  "sha256": "678b921802f68306fd7d2b111d5e48d5b737aec637dcc6a9eecbf309998dbeb9",
-  "notes": "Fixes and improvements.",
+  "versionCode": 40,
+  "versionName": "0.6.3",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.6.3.apk",
+  "sha256": "c85ed1d8c25c7e1144cf1030e298139adb7280fe3a714b50cbcf90672b1db843",
+  "notes": "Saved messages, mark as read or unread, mute chats, and report a problem with screenshots.",
   "required": false
 }
