@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Download Yorld for Android</title>
+<meta name="description" content="Yorld: share your world. Photos, reels, videos, chat, calls and games. Download the Android app.">
+<meta property="og:title" content="Download Yorld for Android">
+<meta property="og:description" content="Share your world. Photos, reels, videos, chat, calls and games.">
+<meta name="theme-color" content="#1d0c45">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #F5F1E8;
+    background:
+      radial-gradient(700px 520px at 50% 18%, rgba(124, 58, 237, .55), rgba(124, 58, 237, 0) 70%),
+      linear-gradient(180deg, #12072b 0%, #1d0c45 50%, #2a1166 100%);
+    background-attachment: fixed; display: flex; justify-content: center; padding: 48px 20px 36px;
+  }
+  main { width: 100%; max-width: 420px; text-align: center; }
+  .icon {
+    width: 104px; height: 104px; margin: 0 auto; border-radius: 26px; position: relative;
+    background: linear-gradient(150deg, #8B4DF5 0%, #6D28D9 45%, #4C1D95 100%);
+    box-shadow: 0 20px 48px rgba(10, 2, 30, .6), 0 0 70px rgba(139, 77, 245, .4), inset 0 2px 0 rgba(255, 255, 255, .2);
+  }
+  .icon svg { position: absolute; left: 12px; top: 12px; width: 80px; height: 80px; }
+  h1 { margin: 22px 0 4px; font-size: 44px; letter-spacing: -.02em; font-weight: 800; }
+  .tag { margin: 0; font-size: 18px; color: rgba(245, 241, 232, .75); }
+  .btn {
+    display: block; margin: 30px 0 10px; padding: 18px 20px; border-radius: 16px; border: 0; width: 100%;
+    font-size: 20px; font-weight: 800; color: #1a0b3d; text-decoration: none;
+    background: linear-gradient(180deg, #F6CF7A 0%, #E9B44C 100%); box-shadow: 0 12px 34px rgba(233, 180, 76, .3);
+  }
+  .meta { font-size: 14px; color: rgba(245, 241, 232, .6); }
+  .note {
+    display: none; margin: 18px 0 0; padding: 14px 16px; border-radius: 14px; text-align: left; font-size: 15px; line-height: 1.45;
+    background: rgba(233, 180, 76, .12); border: 1px solid rgba(233, 180, 76, .4);
+  }
+  .note a { color: #F6CF7A; font-weight: 700; }
+  .steps {
+    margin: 26px 0 0; padding: 18px 18px 6px; border-radius: 18px; text-align: left;
+    background: rgba(245, 241, 232, .06); border: 1px solid rgba(245, 241, 232, .12);
+  }
+  .steps h2 { margin: 0 0 12px; font-size: 16px; color: #E9B44C; letter-spacing: .06em; text-transform: uppercase; }
+  .step { display: flex; gap: 12px; margin-bottom: 14px; font-size: 15px; line-height: 1.45; color: rgba(245, 241, 232, .85); }
+  .num {
+    flex: none; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+    font-size: 14px; font-weight: 800; color: #1a0b3d; background: #E9B44C;
+  }
+  footer { margin-top: 26px; font-size: 13px; color: rgba(245, 241, 232, .45); }
+</style>
+</head>
+<body>
+<main>
+  <div class="icon">
+    <svg viewBox="0 0 120 120" aria-hidden="true">
+      <line x1="60" y1="72" x2="60" y2="102" stroke="#F5F1E8" stroke-width="15" stroke-linecap="round"/>
+      <path d="M14 26 C16 53 35 67 60 75 C48 62 39 48 34 26 A10 10 0 0 0 14 26 Z" fill="#F5F1E8"/>
+      <path d="M106 26 C104 53 85 67 60 75 C72 62 81 48 86 26 A10 10 0 0 1 106 26 Z" fill="#F5F1E8"/>
+      <circle cx="60" cy="44" r="11" fill="#E9B44C"/>
+    </svg>
+  </div>
+  <h1>yorld</h1>
+  <p class="tag">Share your world.</p>
+
+  <a class="btn" id="dl" href="https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld.apk">Download for Android</a>
+  <div class="meta" id="meta">Android app · about 26 MB</div>
+
+  <div class="note" id="inapp">
+    This browser can't download apps. <a id="chrome" href="#">Open in Chrome</a>, or tap ⋮ and choose
+    "Open in browser", then tap Download.
+  </div>
+
+  <div class="steps">
+    <h2>How to install</h2>
+    <div class="step"><span class="num">1</span><span>Tap <b>Download for Android</b>. If Chrome asks, tap <b>Download anyway</b>.</span></div>
+    <div class="step"><span class="num">2</span><span>Open <b>Yorld.apk</b> from your notifications or Downloads.</span></div>
+    <div class="step"><span class="num">3</span><span>If asked, allow <b>Install unknown apps</b> for your browser, then tap <b>Install</b>.</span></div>
+    <div class="step"><span class="num">4</span><span>Yorld updates itself after this, so you only do this once.</span></div>
+  </div>
+
+  <footer>Google Play version coming soon.</footer>
+</main>
+<script>
+(function () {
+  var apk = "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld.apk";
+  var dl = document.getElementById("dl");
+  var ua = navigator.userAgent || "";
+  var android = /Android/i.test(ua);
+  // Facebook, Messenger, Instagram, Telegram and other in-app browsers often can't download files.
+  var inApp = android && /(FBAN|FBAV|FB_IAB|FBIOS|Instagram|Telegram|Line\/|; wv\))/i.test(ua);
+  var here = location.href.split("#")[0].split("?")[0];
+  var toChrome = "intent://" + here.replace(/^https?:\/\//, "") + "?dl=1#Intent;scheme=https;package=com.android.chrome;" +
+    "S.browser_fallback_url=" + encodeURIComponent(apk) + ";end";
+
+  // Newest version and size from version.json.
+  fetch("version.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (v) {
+    if (v && v.versionName) document.getElementById("meta").textContent = "Version " + v.versionName + " · Android · about 26 MB";
+  }).catch(function () {});
+
+  if (inApp) {
+    document.getElementById("inapp").style.display = "block";
+    document.getElementById("chrome").href = toChrome;
+    dl.href = toChrome;
+    // Try Chrome straight away; the button and note stay for when the app blocks it.
+    setTimeout(function () { location.href = toChrome; }, 400);
+  } else if (/[?&]dl=1/.test(location.search)) {
+    // Came here from an in-app browser: start the download in Chrome.
+    setTimeout(function () { location.href = apk; }, 600);
+  }
+})();
+</script>
+</body>
+</html>
