@@ -1,8 +1,8 @@
 {
-  "versionCode": 60,
-  "versionName": "0.8.3",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.8.3.apk",
-  "sha256": "ce0b24d16f126b8f2ad55e00507f22cb38d7088a5d3b5244ba1d86cff2f21ef2",
-  "notes": "Earn more coins for your own posts, reels, videos, likes, comments and shares.",
+  "versionCode": 61,
+  "versionName": "0.8.4",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.8.4.apk",
+  "sha256": "0173a63790141c4f24cb21d70052dbea90ac950352383712e72dc85309a1efd5",
+  "notes": "Improvements and fixes.",
   "required": true
 }
