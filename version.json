@@ -1,8 +1,8 @@
 {
-  "versionCode": 49,
-  "versionName": "0.7.2",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.7.2.apk",
-  "sha256": "0271a18f65107fe002f2754028b7d6e20c3d61434de979b4cb3b0136d305a2db",
-  "notes": "Better privacy for your account details, video and reel copyright protection, and updated rules.",
+  "versionCode": 50,
+  "versionName": "0.7.3",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.7.3.apk",
+  "sha256": "6ef2c7510229d2ec45ca0d5b51e870c6dc1bec5cebd737ba4ef8f44e99df6366",
+  "notes": "Fixes and improvements.",
   "required": true
 }
