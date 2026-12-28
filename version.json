@@ -1,8 +1,8 @@
 {
-  "versionCode": 58,
-  "versionName": "0.8.1",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.8.1.apk",
-  "sha256": "cb98d7f982f945277264c12cf7f840c5ddeab29c4a0aa5578fa025ac53e93cdb",
+  "versionCode": 59,
+  "versionName": "0.8.2",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.8.2.apk",
+  "sha256": "656016aa1fa793813b504f8178b64cd750e879427008e5a15097fa71f6bd75ef",
   "notes": "Yorld 0.8: voice and video calls, ads, safety and privacy improvements.",
   "required": true
 }
