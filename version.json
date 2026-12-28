@@ -1,8 +1,8 @@
 {
-  "versionCode": 48,
-  "versionName": "0.7.1",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.7.1.apk",
-  "sha256": "6a89ee6475a03cb88296edebf31ff8752fad894c41beceba3aa3f4aa90041f56",
-  "notes": "Switch a voice call to video, better reporting, protection for your posts, and updated rules.",
-  "required": false
+  "versionCode": 49,
+  "versionName": "0.7.2",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.7.2.apk",
+  "sha256": "0271a18f65107fe002f2754028b7d6e20c3d61434de979b4cb3b0136d305a2db",
+  "notes": "Better privacy for your account details, video and reel copyright protection, and updated rules.",
+  "required": true
 }
