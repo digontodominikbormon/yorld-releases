@@ -1,8 +1,8 @@
 {
-  "versionCode": 55,
-  "versionName": "0.7.8",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.7.8.apk",
-  "sha256": "3ac5acb4ba9d3a8d6e9e0181523dbdf9c79b49d16069e4cb837119eabaffb9fb",
+  "versionCode": 56,
+  "versionName": "0.7.9",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.7.9.apk",
+  "sha256": "feddfba6dc376999636417319de335038561bcba34b120506e392f7ffa300b39",
   "notes": "Fixes and improvements.",
   "required": true
 }
