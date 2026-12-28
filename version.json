@@ -1,8 +1,8 @@
 {
-  "versionCode": 46,
-  "versionName": "0.6.9",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.6.9.apk",
-  "sha256": "22b2836b4614b674f93c5952630ef1544375f748d7eacd8edfa9644c306cd303",
-  "notes": "Fixes and improvements.",
+  "versionCode": 47,
+  "versionName": "0.7.0",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.7.0.apk",
+  "sha256": "0454e61a9616df4128b54d45ecbda7962c0c4a2e1b1c256f8c336805ded7ce14",
+  "notes": "Voice and video calls are here.",
   "required": false
 }
