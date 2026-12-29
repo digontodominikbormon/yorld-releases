@@ -1,8 +1,8 @@
 {
-  "versionCode": 64,
-  "versionName": "0.8.7",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.8.7.apk",
-  "sha256": "5ef71f884d6ce8985d836e814bf79b86b7918cae76663c589d459663ede97c02",
-  "notes": "Faster loading. Watch now opens on Reels.",
+  "versionCode": 67,
+  "versionName": "0.8.8",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.8.8.apk",
+  "sha256": "156e221bc96bfbb48619682b2ea725b71e009ee6303142feaa2b3b589fa978cd",
+  "notes": "New reactions: hold Like to choose one. A fresh look across the app. Your feed now opens right away.",
   "required": true
 }
