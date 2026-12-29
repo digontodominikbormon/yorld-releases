@@ -1,8 +1,8 @@
 {
-  "versionCode": 63,
-  "versionName": "0.8.6",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.8.6.apk",
-  "sha256": "87dc32c97d2681ac315112d1fc835453edbc04de9064d6de8e471ea8e5695622",
-  "notes": "Improvements and fixes.",
+  "versionCode": 64,
+  "versionName": "0.8.7",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.8.7.apk",
+  "sha256": "5ef71f884d6ce8985d836e814bf79b86b7918cae76663c589d459663ede97c02",
+  "notes": "Faster loading. Watch now opens on Reels.",
   "required": true
 }
