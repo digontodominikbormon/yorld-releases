@@ -1,8 +1,8 @@
 {
-  "versionCode": 67,
-  "versionName": "0.8.8",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.8.8.apk",
-  "sha256": "156e221bc96bfbb48619682b2ea725b71e009ee6303142feaa2b3b589fa978cd",
-  "notes": "New reactions: hold Like to choose one. A fresh look across the app. Your feed now opens right away.",
+  "versionCode": 68,
+  "versionName": "0.8.9",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.8.9.apk",
+  "sha256": "ac41d67ef6df71c8276b56b44344c3dd441aff3e5e2755e4ef7322af40160538",
+  "notes": "Faster, lighter messaging. Yorld Coins are now available only in eligible countries. Monetization stays open to everyone who meets the requirements.",
   "required": true
 }
