@@ -1,8 +1,8 @@
 {
-  "versionCode": 69,
-  "versionName": "0.9.0",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.9.0.apk",
-  "sha256": "e50d2c96f569fe3c8441bade820131174342478cc8405f7173d7938198cab401",
-  "notes": "A fresh new look. React to comments with all six reactions, hear new reaction sounds, and come back to any tab right where you left it. Yorld Coins are open in every country.",
+  "versionCode": 70,
+  "versionName": "0.9.1",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.9.1.apk",
+  "sha256": "ff0ed8d4d67936ba1bb26d8a470ccaaa44f9691f5dfa8b8d4e77b78215601e5c",
+  "notes": "Four new games: Slice, Dash, Bubbles and Blades. Lost a round? You may be able to watch an ad and continue where you stopped. Larger like, comment and share buttons.",
   "required": true
 }
