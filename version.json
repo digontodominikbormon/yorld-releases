@@ -1,8 +1,8 @@
 {
-  "versionCode": 71,
-  "versionName": "0.9.2",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.9.2.apk",
-  "sha256": "022b2dd93f8c7049cbda18ec4607109e59d43093bad46c5df898bc9e82d04311",
-  "notes": "The invite card in Yorld Coins now explains the 5% invite commission. Clearer wording for coins from games.",
+  "versionCode": 72,
+  "versionName": "0.9.3",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.9.3.apk",
+  "sha256": "caee94a754ea4047d239b94ac30e3107f8174610fad6f1359e875d3688afe1f0",
+  "notes": "Two new games! Shikha: the power is out, so carry the flame and light every lamp. Nokshi: you are the needle, sew fast before the quilt rips.",
   "required": false
 }
