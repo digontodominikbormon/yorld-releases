@@ -1,8 +1,8 @@
 {
-  "versionCode": 72,
-  "versionName": "0.9.3",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.9.3.apk",
-  "sha256": "caee94a754ea4047d239b94ac30e3107f8174610fad6f1359e875d3688afe1f0",
-  "notes": "Two new games! Shikha: the power is out, so carry the flame and light every lamp. Nokshi: you are the needle, sew fast before the quilt rips.",
+  "versionCode": 73,
+  "versionName": "0.9.4",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.9.4.apk",
+  "sha256": "e6f771edd844be1efdb7535a6c78f2d0ff1ce3e9e8eae716b1f8b191bf54fd00",
+  "notes": "Shikha is all new: 50 levels in five places, bats, burning straw and a rising river, a village that lights up as you win, new flames to unlock and music.",
   "required": false
 }
