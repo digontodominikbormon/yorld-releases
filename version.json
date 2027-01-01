@@ -1,8 +1,8 @@
 {
-  "versionCode": 73,
-  "versionName": "0.9.4",
-  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.9.4.apk",
-  "sha256": "e6f771edd844be1efdb7535a6c78f2d0ff1ce3e9e8eae716b1f8b191bf54fd00",
-  "notes": "Shikha is all new: 50 levels in five places, bats, burning straw and a rising river, a village that lights up as you win, new flames to unlock and music.",
-  "required": false
+  "versionCode": 74,
+  "versionName": "0.9.5",
+  "apkUrl": "https://raw.githubusercontent.com/digontodominikbormon/yorld-releases/main/Yorld-0.9.5.apk",
+  "sha256": "276f4aa40e190bf6bb5448c8166b09f679711f3bce4a798e1d627da0a733d4fe",
+  "notes": "Meet Flame Home (was Shikha): 50 levels in five places, bats, burning straw, a rising river and a village that lights up as you win. Nokshi is now Quilt Rush. Your levels and stars are safe.",
+  "required": true
 }
